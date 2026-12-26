@@ -83,7 +83,7 @@ describe('Phase 36 release checks', () => {
     expect(ok).toEqual([]);
     expect(
       packBudgetErrors({
-        unpackedBytes: 3_200_000,
+        unpackedBytes: 3_240_000,
         fileCount: 101,
         hardDeps: ['commander'],
         previousHardDeps: ['commander'],

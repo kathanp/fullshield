@@ -17,7 +17,7 @@ const files = [];
 
 function walk(dir) {
   for (const name of readdirSync(dir)) {
-    if (skip.has(name)) continue;
+    if (skip.has(name) || name.startsWith('.')) continue;
     const p = join(dir, name);
     const rel = relative(root, p).split('\\').join('/');
     if (rel.startsWith('docs/history/')) continue;

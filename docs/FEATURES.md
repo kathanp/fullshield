@@ -1,4 +1,10 @@
-# FullShield features (3.11.0)
+# FullShield features (3.12.0)
+
+## 3.12.0
+
+### Experimental (`FULLSHIELD_EXPERIMENTAL_GRAPHQL`)
+
+Minor on 3.11.0. The package number is 3.12.0. It is tagged. `scan --modules graphql` with `FULLSHIELD_EXPERIMENTAL_GRAPHQL=1` treats a GraphQL resolver argument as a source. An Apollo, GraphQL Yoga, or `graphqlHTTP` resolver `args` value that reaches SQL is `GRAPHQL-SQL-001`. The same argument that reaches a shell is `GRAPHQL-CMD-001`. The same argument that reaches a path is `GRAPHQL-PATH-001`. The same argument that reaches a URL is `GRAPHQL-SSRF-001`. A checked field, a constant, and a file that only contains the words `graphql` and `query` stay quiet. The default scan does not request this module. No package is installed and no server is started. Flag off, default `scan --json` is unchanged. A `--repo` run does not park. The flag is set in the environment. It is not a new `--help` line. This is not an authorization check. Introspection and a missing depth limit stay on their existing checks and are not findings of this module. The `FULLSHIELD_EXPERIMENTAL_CLASSES` GraphQL check is not this module and is not the verdict.
 
 ## 3.11.0
 

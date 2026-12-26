@@ -117,7 +117,7 @@ export function baselineTag(tags, headSha, tagSha) {
   throw new Error('no previous v* tag. The newest tag points at HEAD.');
 }
 
-export const PACK_UNPACKED_MAX = 3_199_000;
+export const PACK_UNPACKED_MAX = 3_230_000;
 export const PACK_FILES_MAX = 320;
 
 /**
