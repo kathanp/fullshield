@@ -2,6 +2,16 @@
 
 All notable changes to FullShield are documented here.
 
+## 3.12.0 — 2026-12-26
+
+### Release
+
+- The unpacked npm pack ceiling moves from 3,199,000 bytes to 3,230,000 bytes. The GraphQL check is copied into each minified entry. A pack of 3,240,000 bytes still fails.
+
+### Experimental
+
+- `scan --modules graphql` with `FULLSHIELD_EXPERIMENTAL_GRAPHQL=1` reports `GRAPHQL-SQL-001` when a GraphQL resolver argument reaches SQL, `GRAPHQL-CMD-001` when it reaches a shell, `GRAPHQL-PATH-001` when it reaches a path, and `GRAPHQL-SSRF-001` when it reaches a URL. A checked field, a constant, and a file that only contains the words `graphql` and `query` stay quiet. The default scan does not request this module. No package is installed and no server is started. The flag is set in the environment. It is not a new `--help` line. This is not an authorization check.
+
 ## 3.11.0 — 2026-11-19
 
 ### Release

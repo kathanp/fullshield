@@ -198,6 +198,10 @@ rules/DLP-INTERNAL-001.md
 rules/DLP-PII-001.md
 rules/DLP-SECRET-001.md
 rules/DLP-STACK-001.md
+rules/GRAPHQL-CMD-001.md
+rules/GRAPHQL-PATH-001.md
+rules/GRAPHQL-SQL-001.md
+rules/GRAPHQL-SSRF-001.md
 rules/HOST-SSH-001.md
 rules/HOST-SSH-002.md
 rules/HOST-SSH-003.md

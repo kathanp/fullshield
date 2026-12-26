@@ -159,6 +159,15 @@ Requires `FULLSHIELD_EXPERIMENTAL_DLP=1` and `shieldGuard({ dlp: { mode } })`. N
 | [CONTRACT-SPEC-001](CONTRACT-SPEC-001.md) | OpenAPI path and method with no registered route |
 | [CONTRACT-ROUTE-001](CONTRACT-ROUTE-001.md) | Registered route with no OpenAPI path and method |
 
+## GraphQL (experimental, `FULLSHIELD_EXPERIMENTAL_GRAPHQL=1` and `--modules graphql`)
+
+| ID | What |
+|---|---|
+| [GRAPHQL-SQL-001](GRAPHQL-SQL-001.md) | Resolver argument reaches SQL |
+| [GRAPHQL-CMD-001](GRAPHQL-CMD-001.md) | Resolver argument reaches a shell |
+| [GRAPHQL-PATH-001](GRAPHQL-PATH-001.md) | Resolver argument reaches a path |
+| [GRAPHQL-SSRF-001](GRAPHQL-SSRF-001.md) | Resolver argument reaches a URL |
+
 ## tRPC (experimental, `FULLSHIELD_EXPERIMENTAL_TRPC=1` and `--modules trpc`)
 
 | ID | What |
